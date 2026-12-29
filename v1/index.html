@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="从公司视角梳理 K-pop 第一代到第五代：公司、团体、成员、代表作与关系网络。资料截止 2026 年 12 月。">
+  <title>K/ARCHIVE — K-POP 公司·世代·关系图谱</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2309090c'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='36' fill='%23d7ff3f'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="K/ARCHIVE 首页">
+      <span class="brand-mark">K</span><span class="brand-slash">/</span><span class="brand-word">ARCHIVE</span>
+      <sup class="brand-sup">05</sup>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <a href="#origins">起点</a>
+      <a href="#generations">世代</a>
+      <a href="#companies">公司</a>
+      <a href="#groups">团体</a>
+      <a href="#members">成员</a>
+      <a href="#relations">关系</a>
+    </nav>
+    <div class="header-actions">
+      <span class="cutoff-pill"><i></i> 资料 2026.12</span>
+      <button class="search-trigger" id="open-search" type="button" aria-label="搜索">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4.2-4.2"></path></svg>
+        <span>搜索</span><kbd>⌘K</kbd>
+      </button>
+      <button class="menu-trigger" id="menu-trigger" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-orb hero-orb-a"></div>
+        <div class="hero-orb hero-orb-b"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-watermark">K</div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-kicker reveal">
+            <span>FROM SEO TAEJI TO THE FIFTH GENERATION</span>
+            <span class="hero-kicker-line"></span>
+            <span>1992 — 2026</span>
+          </div>
+          <h1 class="hero-title reveal">
+            <span class="hero-title-small">K-POP</span>
+            <span class="hero-title-big">公司 · 世代</span>
+            <span class="hero-title-big"><em>关系</em>图谱</span>
+          </h1>
+          <p class="hero-desc reveal">
+            不是一张组合名单，而是一部产业史：<strong>谁发明了偶像，谁改写了市场，谁在下一代掉队，谁又用资本与厂牌重新入场。</strong>
+          </p>
+          <div class="hero-cta reveal">
+            <a class="btn btn-primary" href="#generations">进入五代时间轴 <span>↓</span></a>
+            <a class="btn btn-ghost" href="#relations">打开关系雷达 <span>↗</span></a>
+          </div>
+          <div class="hero-note reveal">
+            <span class="pulse-dot"></span>
+            <span>覆盖 <b data-stat="groups">—</b> 组团体 · <b data-stat="members">—</b> 位成员 · <b data-stat="companies">—</b> 家公司/厂牌</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="五代概览">
+          <div class="hero-disc" aria-hidden="true">
+            <div class="disc-ring ring-1"></div>
+            <div class="disc-ring ring-2"></div>
+            <div class="disc-ring ring-3"></div>
+            <div class="disc-label">K<br><span>ARCHIVE</span></div>
+          </div>
+          <div class="gen-stack" id="hero-gen-stack"></div>
+          <div class="hero-visual-caption">点击任意一代，直接筛选团体档案</div>
+        </div>
+      </div>
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track" id="hero-marquee"></div>
+      </div>
+    </section>
+
+    <!-- ORIGINS -->
+    <section class="section section-origins" id="origins">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span>00</span><span>THE COMPANY LENS</span></div>
+          <h2>为什么必须从<em>公司</em>看 K-pop</h2>
+          <p class="section-lede">组合会被记住，但决定组合能否诞生、以什么方式被看见、又能活多久的，是公司。K-pop 的每一次世代更替，背后都是一次公司能力结构的重写。</p>
+        </div>
+
+        <div class="origin-grid">
+          <article class="origin-card origin-card-main reveal">
+            <div class="origin-year">1992</div>
+            <div class="origin-label">MARKET PROOF</div>
+            <h3>徐太志和孩子们<br>验证了青少年的购买力</h3>
+            <p>他们不是练习生工业的产物，却用现代舞曲、说唱与青少年偶像形象，证明韩国乐坛的中心可以从演歌与抒情曲转向年轻人。没有这次市场验证，就没有后来可复制的偶像工业。</p>
+            <div class="origin-tags"><span>音乐革命</span><span>受众换代</span><span>非公司起源</span></div>
+          </article>
+          <article class="origin-card reveal">
+            <div class="origin-year">1995</div>
+            <div class="origin-label">SYSTEM</div>
+            <h3>SM 把偶像变成<br>可复制的体系</h3>
+            <p>练习生、长期训练、企划包装、成员分工、概念与粉丝运营——SM 把日本经验改造成韩国版本，1996 年 H.O.T. 出道。偶像从此不是“被发现的天才”，而是“被生产出来的产品”。</p>
+            <div class="origin-tags"><span>练习生制</span><span>企划包装</span><span>工业化</span></div>
+          </article>
+          <article class="origin-card reveal">
+            <div class="origin-year">2005→</div>
+            <div class="origin-label">CAPITAL</div>
+            <h3>厂牌、平台与资本<br>重写“几大”</h3>
+            <p>JYP 用亲切感、YG 用嘻哈、Big Hit 用粉丝直连，分别切开不同的市场。到第四、五代，竞争不再是“谁有一组顶流”，而是“谁拥有更多可以持续试错的厂牌与平台”。</p>
+            <div class="origin-tags"><span>多厂牌</span><span>粉丝平台</span><span>资本化</span></div>
+          </article>
+        </div>
+
+        <div class="stat-band reveal" aria-label="档案统计">
+          <div class="stat-cell">
+            <div class="stat-num" data-stat="groups">—</div>
+            <div class="stat-label">组完整团体档案</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num" data-stat="members">—</div>
+            <div class="stat-label">位成员（含前成员）</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num" data-stat="companies">—</div>
+            <div class="stat-label">家公司 / 厂牌</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num" data-stat="works">—</div>
+            <div class="stat-label">条代表作 / 关键作品</div>
+          </div>
+          <div class="stat-cell stat-cell-wide">
+            <div class="stat-num">5</div>
+            <div class="stat-label">个世代 · 1996 → 2026</div>
+          </div>
+        </div>
+
+        <blockquote class="pull-quote reveal">
+          <span class="quote-mark">“</span>
+          <p>K-pop 不是一种曲风，而是一套把练习生、歌曲、造型、粉丝与资本组织起来的方法。</p>
+          <cite>— 本档案的观看方式</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- GENERATIONS -->
+    <section class="section section-generations" id="generations">
+      <div class="wrap">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <div class="eyebrow"><span>01</span><span>FIVE GENERATIONS</span></div>
+            <h2>五代人，<em>五次改写</em></h2>
+          </div>
+          <p class="section-lede">世代不是自然规律，而是产业为了讲述自己而发明的分期。它有用，但边界始终有争议：BTS 既有“二代尾声”的说法，也常被放进第三代的开端。本页采用目前最常见的 1996—2026 五代划分，并在详情中注明转折点。</p>
+        </div>
+        <div class="generation-rail" id="generation-rail"></div>
+        <div class="generation-note reveal">
+          <span class="note-key">读法</span>
+          <span>每一代先看“公司结构”，再看“团体答案”。点击卡片，下方团体档案会自动筛选到该世代。</span>
+        </div>
+
+        <div class="timeline-block">
+          <div class="sub-head reveal">
+            <div class="eyebrow"><span>01.5</span><span>TURNING POINTS</span></div>
+            <h3>产业转折时间轴</h3>
+            <p>从一次舞台，到一次收购：这些节点改变了公司之间的力量对比。</p>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANIES -->
+    <section class="section section-companies" id="companies">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span>02</span><span>THE COMPANY MAP</span></div>
+          <h2>不是“四大”，<br>而是<em>四层结构</em></h2>
+          <p class="section-lede">第一代是“双雄 + 外围生态”，第二代是“三足鼎立”，第四代变成“四巨头 + 多厂牌”。今天看公司，要同时看三件事：它自己做什么、它拥有哪些厂牌、它被谁持有。</p>
+        </div>
+
+        <div class="camp-band reveal" id="camp-band"></div>
+
+        <div class="filter-row company-filters reveal">
+          <div class="filter-chips" id="company-kind-chips" role="group" aria-label="按公司类型筛选"></div>
+          <div class="result-count" id="company-count"></div>
+        </div>
+        <div class="company-grid" id="company-grid"></div>
+
+        <div class="extra-ecosystem reveal">
+          <div class="sub-head">
+            <div class="eyebrow"><span>02.5</span><span>THE OUTER RING</span></div>
+            <h3>没有展开档案的公司，也在改变生态</h3>
+            <p>以下公司/厂牌在特定世代或品类中具有代表性，但本页没有为它们建立完整团体与成员档案。</p>
+          </div>
+          <div class="extra-list" id="extra-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GROUPS -->
+    <section class="section section-groups" id="groups">
+      <div class="wrap">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <div class="eyebrow"><span>03</span><span>GROUP ARCHIVE</span></div>
+            <h2>团体名册：<em>每一组都是<span class="nowrap">一个答案</span></em></h2>
+          </div>
+          <p class="section-lede">同一代里，有人用自作曲，有人用世界末日般的世界观，有人用“邻家感”。点击任意团体，查看公司位置、代表作（每条附 B 站 MV 搜索）、成员、前成员、关系、粉丝文化、公开恋爱与婚姻，以及「争议与低潮」。</p>
+        </div>
+
+        <div class="tier-board reveal" id="tier-board" aria-label="知名度梯队"></div>
+
+        <div class="filter-panel reveal">
+          <div class="filter-line">
+            <div class="filter-chips" id="group-gen-chips" role="group" aria-label="按世代筛选"></div>
+            <div class="filter-right">
+              <label class="select-wrap"><span>公司</span><select id="group-company-select"></select></label>
+              <label class="select-wrap"><span>类型</span><select id="group-type-select"><option value="">全部</option><option value="男团">男团</option><option value="女团">女团</option></select></label>
+              <label class="select-wrap"><span>状态</span><select id="group-state-select"><option value="">全部</option><option value="active">活跃</option><option value="hiatus">停止 / 间歇</option><option value="disbanded">解散</option><option value="reunion">重组</option><option value="special">特殊</option></select></label>
+              <label class="select-wrap"><span>争议</span><select id="group-controversy-select"><option value="">全部</option><option value="serious">含司法 / 指控</option><option value="low">仅低潮 / 变动</option></select></label>
+            </div>
+          </div>
+          <div class="filter-line tier-filter-line">
+            <span class="filter-caption">知名度</span>
+            <div class="filter-chips" id="group-tier-chips" role="group" aria-label="按知名度等级筛选"></div>
+            <span class="tier-filter-hint">S → C</span>
+          </div>
+          <div class="filter-line filter-line-last">
+            <div class="search-inline">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4.2-4.2"></path></svg>
+              <input type="search" id="group-search" placeholder="搜索团体、公司、代表作、争议或关键词…" autocomplete="off">
+            </div>
+            <label class="select-wrap sort-wrap"><span>排序</span><select id="group-sort-select"><option value="debut">出道时间</option><option value="tier">知名度</option><option value="name">名称</option><option value="gen">世代</option><option value="members">成员数</option></select></label>
+            <button class="text-btn" id="group-reset" type="button">清除筛选</button>
+          </div>
+        </div>
+        <div class="result-line">
+          <div class="result-count" id="group-count">—</div>
+          <div class="legend-inline"><span><i class="dot dot-gen"></i> 颜色 = 世代</span><span><i class="dot dot-photo"></i> 照片来自 Wikipedia / Wikimedia</span></div>
+        </div>
+        <div class="group-grid" id="group-grid"></div>
+        <div class="empty-state" id="group-empty" hidden>
+          <div class="empty-mark">∅</div>
+          <h3>没有匹配的团体</h3>
+          <p>试试换一个世代、公司，或减少关键词。</p>
+          <button class="btn btn-ghost small" type="button" data-reset-groups>重置筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERS -->
+    <section class="section section-members" id="members">
+      <div class="wrap">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <div class="eyebrow"><span>04</span><span>MEMBER INDEX</span></div>
+            <h2>成员索引：<em>名字、面孔与作品</em></h2>
+          </div>
+          <p class="section-lede">覆盖当前与前成员。每位成员都尽量附上照片、本名、队内定位、所属团体与个人代表作；照片已打包成本地肖像包，离线也能显示；没有独立公开肖像的成员，使用设计占位而不是错误图片。成员个人不单独排名，卡片标注所属团体的知名度等级。</p>
+        </div>
+
+        <div class="filter-panel reveal">
+          <div class="filter-line">
+            <div class="filter-chips" id="member-gen-chips" role="group" aria-label="按世代筛选成员"></div>
+            <div class="filter-right">
+              <label class="select-wrap"><span>团体</span><select id="member-group-select"></select></label>
+              <label class="select-wrap"><span>等级</span><select id="member-tier-select"><option value="">全部等级</option><option value="S">S 级</option><option value="A">A 级</option><option value="B">B 级</option><option value="C">C 级</option></select></label>
+            </div>
+          </div>
+          <div class="filter-line filter-line-last">
+            <div class="search-inline">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4.2-4.2"></path></svg>
+              <input type="search" id="member-search" placeholder="搜索成员、本名、团体或个人作品…" autocomplete="off">
+            </div>
+            <button class="text-btn" id="member-reset" type="button">清除筛选</button>
+          </div>
+        </div>
+        <div class="result-line">
+          <div class="result-count" id="member-count">—</div>
+          <div class="photo-status" id="photo-status"><i></i><span>照片加载中…</span></div>
+        </div>
+        <div class="member-grid" id="member-grid"></div>
+        <div class="load-more-wrap">
+          <button class="btn btn-ghost" id="member-load-more" type="button">加载更多成员</button>
+        </div>
+        <div class="empty-state" id="member-empty" hidden>
+          <div class="empty-mark">∅</div>
+          <h3>没有匹配的成员</h3>
+          <p>试试团体、世代或关键词的其他组合。</p>
+          <button class="btn btn-ghost small" type="button" data-reset-members>重置筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELATIONS -->
+    <section class="section section-relations" id="relations">
+      <div class="wrap">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <div class="eyebrow"><span>05</span><span>RELATION RADAR</span></div>
+            <h2>关系雷达：<em>点选一个中心</em></h2>
+          </div>
+          <p class="section-lede">选择一个公司或团体作为中心，雷达会把它直接相关的节点拉到周围：同门团体、母公司/厂牌、对手、传承、成员流转与选秀节目。点击任意节点即可换中心。</p>
+        </div>
+
+        <div class="radar-controls reveal">
+          <div class="radar-presets" id="radar-presets"></div>
+          <label class="select-wrap radar-select"><span>中心</span><select id="radar-select"></select></label>
+        </div>
+
+        <div class="radar-layout">
+          <div class="radar-panel reveal">
+            <div class="radar-scroll">
+              <div class="radar-stage" id="radar-stage">
+                <svg class="radar-links" id="radar-links" viewBox="0 0 980 620" aria-hidden="true"></svg>
+                <div class="radar-nodes" id="radar-nodes"></div>
+              </div>
+            </div>
+            <div class="radar-legend" id="radar-legend"></div>
+          </div>
+          <aside class="radar-side reveal" id="radar-side"></aside>
+        </div>
+
+        <div class="lineage-block">
+          <div class="sub-head reveal">
+            <div class="eyebrow"><span>05.5</span><span>THE SURVIVAL CONVEYOR</span></div>
+            <h3>选秀传送带：限定团的“第二人生”</h3>
+            <p>限定团解散不是终点：成员会流向新的团体，或者成为下一轮选秀的导师与参照。下面这条传送带只看“节目 → 团体 → 代表人物”，不展开全部成员。</p>
+          </div>
+          <div class="lineage-track" id="lineage-track"></div>
+        </div>
+
+        <div class="romance-block" id="romance-block">
+          <div class="sub-head reveal">
+            <div class="eyebrow"><span>05.7</span><span>PUBLIC ROMANCE & MARRIAGE</span></div>
+            <h3>现实关系：公开恋爱与婚姻</h3>
+            <p>只整理本人或公司公开确认、以及权威媒体确认的恋爱、婚姻、离婚与子女信息。未确认的绯闻不收录——“桃色新闻”也可以有边界。</p>
+          </div>
+          <div class="romance-board" id="romance-board"></div>
+        </div>
+
+        <div class="relation-essay reveal">
+          <div class="essay-card">
+            <div class="essay-num">→</div>
+            <div>
+              <h3>第一代：公司就是阵营</h3>
+              <p>SM 与 DSP 的对垒、JYP 的亲切感、YG 的嘻哈支线，决定了 1990 年代末的偶像版图。公司名字本身就是粉丝选择的一部分。</p>
+            </div>
+          </div>
+          <div class="essay-card">
+            <div class="essay-num">→</div>
+            <div>
+              <h3>第二代：三足鼎立，中型公司入场</h3>
+              <p>东方神起、BIGBANG、Wonder Girls 分别把日本、创作者、美国市场写进路线；Cube、Starship、Pledis、FNC 等中型公司开始批量制造一线团体。</p>
+            </div>
+          </div>
+          <div class="essay-card">
+            <div class="essay-num">→</div>
+            <div>
+              <h3>第三—五代：厂牌网络取代单极</h3>
+              <p>HYBE 用多厂牌、Weverse 与并购成为新巨头；Kakao 通过 SM、Starship、High Up 形成资本阵营；CJ ENM 用 WAKEONE 把选秀节目接进产业。第五代没有唯一中心，只有不断重组的网络。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHOD / FOOTER -->
+    <section class="section section-method" id="method">
+      <div class="wrap">
+        <div class="method-grid">
+          <div class="method-copy reveal">
+            <div class="eyebrow"><span>06</span><span>HOW TO READ THIS ARCHIVE</span></div>
+            <h2>关于这份档案</h2>
+            <p>本页以“公司 → 世代 → 团体 → 成员 → 关系”为组织方式，并增设“知名度梯队”与“争议与低潮”两个观察层。覆盖 1996—2026 年具有产业节点意义的 <b data-stat="groups">—</b> 组团体、<b data-stat="members">—</b> 位成员（含前成员）与 <b data-stat="companies">—</b> 家公司/厂牌。它不是“所有出道团体”的数据库，而是理解格局演变的精选档案。</p>
+            <p>知名度等级（S / A / B / C）是编辑索引：以累计大众认知为主，兼顾全球影响、产业位置、代表作品与粉丝规模，不按单一销量排序，也不评价音乐质量；成员个人不单独排名，只标注所属团体等级。争议与低潮只收公开报道、官方回应或司法结果：“指控”不等于定罪，不收录未证实谣言、私生活八卦和匿名爆料。</p>
+            <p>照片为成员或团体的公开肖像索引，来源 Wikimedia Commons；本页已将其压缩为本地肖像包，离线也能显示，部分成员暂无独立公开肖像时使用字母占位。照片版权归原作者所有，本页仅作信息索引与学习用途，不主张任何版权。</p>
+            <p>分享给朋友：发送整个 <b>kpop-encyclopedia</b> 文件夹或 ZIP，对方解压后双击 <b>index.html</b>；也可以把文件夹拖进 Netlify Drop、GitHub Pages 或 Cloudflare Pages 生成链接。手机端已经适配，字体也做了放大。</p>
+            <p>资料截止 <b>2026 年 12 月 27 日</b>。2026 年发生的合约、成员与资本变动（Kep1er 以 6 人体制续行、ZB1 五人体制、NewJeans 两人体制、SM 收购 High Up 等）已尽量纳入；若你读到的时间更晚，请以公司公告与最新报道为准。</p>
+          </div>
+          <div class="method-side reveal">
+            <div class="method-card">
+              <div class="method-card-title">覆盖原则</div>
+              <ul>
+                <li><b>巨头与厂牌：</b>SM、HYBE、JYP、YG 及其核心厂牌。</li>
+                <li><b>中型公司：</b>DSP、RBW、Starship、Cube、FNC、KQ、S2、High Up、Fantagio 等。</li>
+                <li><b>平台与资本：</b>WAKEONE、THEBLACKLABEL、Kakao、CJ ENM、RBW 等。</li>
+                <li><b>世代争议：</b>BTS 介于二、三代之间；本页按 2012—2017 为第三代处理。</li>
+                <li><b>等级与争议：</b>S/A/B/C 为编辑索引；争议条目只采用公开报道、官方回应或司法结果。</li>
+              </ul>
+            </div>
+            <div class="method-card">
+              <div class="method-card-title">照片与资料</div>
+              <p>照片：Wikipedia / Wikimedia Commons 页面图。文字：维基百科、公司公告与公开报道。完整来源见下方。</p>
+              <a class="btn btn-ghost small" href="#sources">查看来源清单 ↓</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sources-block reveal" id="sources">
+          <div class="sub-head">
+            <div class="eyebrow"><span>06.5</span><span>SOURCES</span></div>
+            <h3>主要来源</h3>
+            <p>以下为文字资料的主要参照；照片来源为 Wikipedia 页面图 API，具体文件版权以 Wikimedia Commons 页面为准。</p>
+          </div>
+          <div class="sources-grid" id="sources-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">K</span><span class="brand-slash">/</span><span class="brand-word">ARCHIVE</span>
+        <p>公司 · 世代 · 团体 · 成员 · 关系</p>
+      </div>
+      <div class="footer-meta">
+        <span>资料截止 2026.12.27</span>
+        <span>非官方粉丝档案 · 仅供学习与研究</span>
+        <span>照片来自 Wikipedia / Wikimedia Commons</span>
+      </div>
+      <a href="#top" class="back-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="search-overlay" id="search-overlay" hidden>
+    <div class="search-backdrop" data-close-search></div>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="全站搜索">
+      <div class="search-panel-head">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4.2-4.2"></path></svg>
+        <input type="search" id="search-overlay-input" placeholder="搜索团体、成员、公司、代表作、争议…" autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-suggest" id="search-suggest">
+        <span>试试：</span>
+        <button type="button" data-search-suggestion="BTS">BTS</button>
+        <button type="button" data-search-suggestion="BLACKPINK">BLACKPINK</button>
+        <button type="button" data-search-suggestion="SM">SM</button>
+        <button type="button" data-search-suggestion="NewJeans">NewJeans</button>
+        <button type="button" data-search-suggestion="SEVENTEEN">SEVENTEEN</button>
+        <button type="button" data-search-suggestion="ARMY">ARMY</button>
+        <button type="button" data-search-suggestion="恋爱">恋爱</button>
+        <button type="button" data-search-suggestion="黑料">黑料</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+      <div class="search-foot"><span>↑↓ 选择</span><span>ENTER 打开</span><span>ESC 关闭</span></div>
+    </div>
+  </div>
+
+  <!-- DRAWER -->
+  <div class="drawer-layer" id="drawer-layer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="详情">
+      <div class="drawer-topbar">
+        <button class="drawer-back" id="drawer-back" type="button" hidden>← 返回</button>
+        <span class="drawer-kicker" id="drawer-kicker">ARCHIVE</span>
+        <button class="drawer-close" id="drawer-close" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="drawer-scroll" id="drawer-scroll"></div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data-core.js"></script>
+  <script src="js/data-g1.js"></script>
+  <script src="js/data-g2.js"></script>
+  <script src="js/data-g3.js"></script>
+  <script src="js/data-g4.js"></script>
+  <script src="js/data-g5.js"></script>
+  <script src="js/data-relations.js"></script>
+  <script src="js/data-tiers.js"></script>
+  <script src="js/data-controversies.js"></script>
+  <script src="js/data-fanculture.js"></script>
+  <script src="js/data-romance.js"></script>
+  <script src="js/data-photos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
